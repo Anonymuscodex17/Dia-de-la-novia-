@@ -1,0 +1,313 @@
+/* ========================= */
+/* CONFIGURACIÓN GENERAL */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(180deg,#090015,#140326,#1c0833,#2b0a3d);
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ========================= */
+/* ESTRELLAS */
+/* ========================= */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background-image:
+    radial-gradient(white 1px,transparent 1px);
+    background-size:45px 45px;
+    opacity:.18;
+    animation:estrellas 70s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes estrellas{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-900px);
+    }
+
+}
+
+/* ========================= */
+/* SECCIONES */
+/* ========================= */
+
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:70px 25px;
+}
+
+/* ========================= */
+/* INICIO */
+/* ========================= */
+
+.contenido{
+    max-width:850px;
+}
+
+h3{
+
+    font-weight:300;
+    letter-spacing:2px;
+    opacity:.8;
+    margin-bottom:25px;
+
+}
+
+h1{
+
+    font-size:80px;
+    margin-bottom:25px;
+
+}
+
+h1 span{
+
+    display:block;
+    font-family:"Great Vibes";
+    color:#ff79c8;
+    font-size:130px;
+    text-shadow:
+    0 0 20px #ff5fb2,
+    0 0 50px #ff5fb2;
+
+}
+
+p{
+
+    font-size:20px;
+    line-height:38px;
+    opacity:.95;
+
+}
+
+/* ========================= */
+/* BOTONES */
+/* ========================= */
+
+button{
+
+    margin-top:45px;
+
+    padding:18px 50px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    color:white;
+
+    background:linear-gradient(45deg,#ff2b87,#ff78be);
+
+    transition:.35s;
+
+    box-shadow:0 0 35px rgba(255,70,170,.45);
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:0 0 55px rgba(255,70,170,.8);
+
+}
+
+/* ========================= */
+/* CARTA */
+/* ========================= */
+
+.carta{
+
+    flex-direction:column;
+
+}
+
+.carta h2{
+
+    font-size:55px;
+
+    margin-bottom:40px;
+
+    color:#ffc5e8;
+
+    font-family:"Great Vibes";
+
+}
+
+#texto{
+
+    width:min(850px,90%);
+
+    min-height:280px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    line-height:40px;
+
+    font-size:20px;
+
+    text-align:left;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.3);
+
+}
+
+/* ========================= */
+/* FLORES */
+/* ========================= */
+
+.flores{
+
+    flex-direction:column;
+
+}
+
+.flores h2{
+
+    font-size:150px;
+
+    animation:latido 2s infinite;
+
+}
+
+.flores h1{
+
+    font-size:55px;
+
+    margin:20px 0;
+
+}
+
+.flores p{
+
+    max-width:800px;
+
+}
+
+/* ========================= */
+/* ANIMACIONES */
+/* ========================= */
+
+@keyframes latido{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+h1{
+
+font-size:45px;
+
+}
+
+h1 span{
+
+font-size:80px;
+
+}
+
+p{
+
+font-size:18px;
+
+line-height:32px;
+
+}
+
+.flores h2{
+
+font-size:90px;
+
+}
+
+.flores h1{
+
+font-size:35px;
+
+}
+
+#texto{
+
+font-size:18px;
+
+padding:25px;
+
+}
+
+}
+/* Ocultar secciones */
+
+.oculto{
+    display:none;
+}
+
+.mostrar{
+    display:flex;
+    animation:aparecer .8s ease;
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
